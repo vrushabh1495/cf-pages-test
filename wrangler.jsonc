@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "cf-pages-test",
+  "name": "cf-pages-test-2",
   "compatibility_date": "2026-07-14",
   "observability": {
     "enabled": true
